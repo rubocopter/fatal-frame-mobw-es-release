@@ -1,29 +1,52 @@
-name: Texto o gráfico sin traducir
-description: Errata, texto en inglés, recorte o gráfico mal alineado.
+name: Error de traducción o gráficos
+description: Erratas, textos en inglés, recortes o elementos visuales incorrectos.
 title: "[Traducción] "
-labels: [traducción]
 body:
-  - type: dropdown
-    id: area
+  - type: markdown
     attributes:
-      label: Tipo de incidencia
-      options:
-        - Texto sin traducir
-        - Errata o estilo
-        - Texto cortado
-        - Gráfico sin traducir
-        - Gráfico desalineado
-    validations:
-      required: true
-  - type: textarea
-    id: context
-    attributes:
-      label: Pantalla, capítulo y detalle
-      description: Aporta el contexto y, si es posible, una captura. Evita spoilers en el título.
-    validations:
-      required: true
+      value: |
+        La versión v0.1.0 aún no se ha revisado de principio a fin jugando; pueden quedar textos y gráficos pendientes de revisión en contexto.
+        Evita spoilers en el título. Adjunta solo capturas pertinentes, nunca archivos del juego ni partidas guardadas.
   - type: input
-    id: version
+    id: version-parche
     attributes:
       label: Versión de la traducción
       placeholder: v0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo de problema
+      options:
+        - Traducción u ortografía
+        - Texto en inglés
+        - Texto cortado o fuera de sitio
+        - Gráfico, menú o tutorial
+        - Otro problema de texto o imagen
+    validations:
+      required: true
+  - type: textarea
+    id: ubicacion
+    attributes:
+      label: Dónde aparece
+      description: Indica capítulo, personaje, documento, menú o escena, y cómo llegar hasta allí. Señala si la descripción contiene spoilers.
+    validations:
+      required: true
+  - type: textarea
+    id: observado
+    attributes:
+      label: Texto o defecto observado
+      description: Transcribe el texto tal como aparece o describe qué falla visualmente.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Corrección propuesta
+      description: Si tienes una propuesta, explica el contexto que la respalda.
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura y datos de pantalla
+      description: Adjunta una captura si puedes. En recortes o problemas gráficos indica resolución y formato de pantalla.

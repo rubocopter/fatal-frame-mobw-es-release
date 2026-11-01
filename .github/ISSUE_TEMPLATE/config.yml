@@ -1,5 +1,11 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Notas de la beta y compatibilidad
+  - name: Compatibilidad y problemas conocidos
+    url: https://github.com/rubocopter/fatal-frame-mobw-es-release#compatibilidad-y-problemas
+    about: Revisa las limitaciones de la beta antes de informar de un problema.
+  - name: Instalación rápida y restauración
+    url: https://github.com/rubocopter/fatal-frame-mobw-es-release#instalación-rápida
+    about: Consulta cómo copiar el ZIP y restaurar los archivos desde tu respaldo.
+  - name: Notas de la versión v0.1.0
     url: https://github.com/rubocopter/fatal-frame-mobw-es-release/releases/tag/v0.1.0
-    about: Revisa las limitaciones conocidas antes de abrir una incidencia.
+    about: Descarga y detalles de la versión actualmente publicada.

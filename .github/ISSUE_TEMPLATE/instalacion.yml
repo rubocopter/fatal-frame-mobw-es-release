@@ -1,25 +1,54 @@
-name: Problema de instalación
-description: El archivo ZIP no se copia correctamente o el juego deja de funcionar.
+name: Problema de instalación o restauración
+description: Errores al extraer el ZIP, copiar binary, iniciar el juego o recuperar el respaldo.
 title: "[Instalación] "
-labels: [instalación]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        El parche se instala copiando la carpeta binary del ZIP en la carpeta que contiene FATAL_FRAME_MOBW.exe. No hay instalador, comprobador ni restauración automática.
+        Cierra el juego antes de copiar los archivos y conserva tu propia copia de seguridad. No adjuntes archivos del juego ni captures datos personales.
   - type: input
-    id: version
+    id: version-parche
     attributes:
-      label: Versión del juego
-      description: Si la conoces, indica el número de versión y la plataforma.
-      placeholder: "PC / Windows, versión ..."
+      label: Versión de la traducción
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Versión de Windows y edición del juego
+      placeholder: Windows 11 / Steam / versión del juego si la conoces
+    validations:
+      required: true
+  - type: dropdown
+    id: accion
+    attributes:
+      label: Acción que falla
+      options:
+        - Descargar o descomprimir el ZIP
+        - Copiar la carpeta binary
+        - Iniciar el juego tras instalar
+        - Actualizar la traducción
+        - Restaurar el respaldo o desinstalar
     validations:
       required: true
   - type: textarea
-    id: steps
+    id: instalacion
     attributes:
-      label: Pasos y resultado
-      description: Indica dónde extrajiste la carpeta binary, qué ocurre y qué esperabas.
+      label: Carpeta de destino y pasos realizados
+      description: Indica si copiaste binary directamente junto a FATAL_FRAME_MOBW.exe y los pasos que seguiste. Oculta datos privados de las rutas.
     validations:
       required: true
   - type: textarea
-    id: mods
+    id: resultado
     attributes:
-      label: Otros mods instalados
-      description: Indica si otros mods modifican los mismos archivos.
+      label: Resultado y mensaje exacto
+      description: Describe qué esperabas, qué ocurrió y cualquier mensaje de error; puedes adjuntar una captura.
+    validations:
+      required: true
+  - type: textarea
+    id: copia-mods
+    attributes:
+      label: Copia de seguridad y otros mods
+      description: Indica si conservaste respaldo y qué otros mods afectan a los mismos archivos. No adjuntes la copia.

@@ -1,9 +1,51 @@
-# Distribution archives are attached to GitHub Releases, never tracked in git.
+# Repositorio público de presentación, soporte y notas de publicación.
+# Solo se versiona contenido explícitamente permitido.
+*
+!*/
+!.gitignore
+!README.md
+!CHANGELOG.md
+!DERECHOS_Y_REUTILIZACION.md
+!docs/releases/*.md
+!.github/ISSUE_TEMPLATE/*.yml
+!assets/banner/fatal-frame-mobw-es.jpg
+
+# Los archivos instalables se distribuyen exclusivamente en GitHub Releases.
+*.exe
+*.dll
+*.msi
 *.zip
 *.7z
 *.rar
-*.exe
-*.bak
-*.tmp
+*.tar
+*.gz
+*.fmsg
+*.kscl
+*.kslt
+*.bin
+*.dat
+*.pak
+*.arc
+*.bundle
+*.ttf
+*.otf
+*.py
+*.pyc
+*.ps1
+*.bat
+*.cmd
+
+# Nunca incorporar fuentes originales del juego, builds o secretos.
+src/
+app/
+source/
+original/
+originals/
+game/
+gamefiles/
+build/
+dist/
+.env
+.env.*
 __pycache__/
-.DS_Store
+.venv/

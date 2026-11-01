@@ -1,23 +1,48 @@
-name: Problema de compatibilidad
-description: Versión del juego, mod o configuración donde el parche no funciona.
+name: Compatibilidad del parche
+description: Problemas con revisiones del juego, otros mods o recursos sustituidos.
 title: "[Compatibilidad] "
-labels: [compatibilidad]
 body:
-  - type: input
-    id: game
+  - type: markdown
     attributes:
-      label: Edición y versión del juego
-      placeholder: "PC / Steam / versión ..."
+      value: |
+        La beta v0.1.0 se ha comprobado estructuralmente en una instalación local identificada como 1.0.0.5. No se ha certificado para todas las revisiones del juego.
+        La instalación manual sustituye 182 recursos sin guardar una copia de seguridad automática. No adjuntes archivos originales del juego ni datos personales.
+  - type: input
+    id: version-parche
+    attributes:
+      label: Versión de la traducción
+      placeholder: v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: edicion-juego
+    attributes:
+      label: Edición y revisión del juego
+      description: Indica tienda o plataforma, versión si la conoces e idioma de origen de la instalación.
+      placeholder: PC / Steam / 1.0.0.5
     validations:
       required: true
   - type: textarea
     id: mods
     attributes:
-      label: Mods y configuración
-      description: Identifica los mods instalados y los recursos que sustituyen, si los conoces.
-  - type: textarea
-    id: problem
-    attributes:
-      label: Qué ocurre y cómo reproducirlo
+      label: Otros mods y cambios de recursos
+      description: Indica qué mods utilizas, si reemplazan archivos de binary y en qué orden los aplicaste.
     validations:
       required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema y pasos para reproducirlo
+      description: Describe qué ocurre, qué esperabas y qué recursos o pantallas parecen afectados.
+    validations:
+      required: true
+  - type: textarea
+    id: pruebas
+    attributes:
+      label: Comprobaciones realizadas
+      description: Indica si ocurre sin otros mods, si restauraste una copia y si verificaste los archivos del juego. No adjuntes archivos del juego.
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Capturas o información adicional
+      description: Incluye capturas o mensajes de error si ayudan, ocultando nombres de usuario y rutas privadas.
