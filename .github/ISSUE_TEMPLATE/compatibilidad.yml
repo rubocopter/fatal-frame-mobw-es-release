@@ -1,0 +1,23 @@
+name: Problema de compatibilidad
+description: Versión del juego, mod o configuración donde el parche no funciona.
+title: "[Compatibilidad] "
+labels: [compatibilidad]
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Edición y versión del juego
+      placeholder: "PC / Steam / versión ..."
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Mods y configuración
+      description: Identifica los mods instalados y los recursos que sustituyen, si los conoces.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qué ocurre y cómo reproducirlo
+    validations:
+      required: true

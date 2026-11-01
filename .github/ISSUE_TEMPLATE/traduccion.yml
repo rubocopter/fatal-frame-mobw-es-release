@@ -1,0 +1,29 @@
+name: Texto o gráfico sin traducir
+description: Errata, texto en inglés, recorte o gráfico mal alineado.
+title: "[Traducción] "
+labels: [traducción]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Tipo de incidencia
+      options:
+        - Texto sin traducir
+        - Errata o estilo
+        - Texto cortado
+        - Gráfico sin traducir
+        - Gráfico desalineado
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Pantalla, capítulo y detalle
+      description: Aporta el contexto y, si es posible, una captura. Evita spoilers en el título.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de la traducción
+      placeholder: v0.1.0

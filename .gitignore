@@ -1,0 +1,9 @@
+# Distribution archives are attached to GitHub Releases, never tracked in git.
+*.zip
+*.7z
+*.rar
+*.exe
+*.bak
+*.tmp
+__pycache__/
+.DS_Store

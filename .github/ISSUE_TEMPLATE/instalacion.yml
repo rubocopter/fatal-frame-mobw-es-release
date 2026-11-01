@@ -1,0 +1,25 @@
+name: Problema de instalación
+description: El archivo ZIP no se copia correctamente o el juego deja de funcionar.
+title: "[Instalación] "
+labels: [instalación]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Versión del juego
+      description: Si la conoces, indica el número de versión y la plataforma.
+      placeholder: "PC / Windows, versión ..."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos y resultado
+      description: Indica dónde extrajiste la carpeta binary, qué ocurre y qué esperabas.
+    validations:
+      required: true
+  - type: textarea
+    id: mods
+    attributes:
+      label: Otros mods instalados
+      description: Indica si otros mods modifican los mismos archivos.
